@@ -126,4 +126,7 @@ form.test input[type=date]{flex:0 1 190px}
   #clock.words{font-size:36px}
   form input{font-size:19px;padding:0 16px}form button{font-size:21px;padding:0 18px}
 }
+/* nothing moves while the page is still opening, so no lamp or glow shows that he has not earned */
+html:not(.ready) *{transition:none!important}
+#panel:empty{visibility:hidden}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

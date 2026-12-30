@@ -161,7 +161,7 @@ function pageBackup() {
 }
 /* #see: the same page, filled from the copy. Nothing can be changed there */
 async function see() {
-  const d = iso(new Date(Date.now() - 4 * 36e5)), p = at0(d); p.setDate(p.getDate() - 6); const V = { seen: 1, tests: [] }; let bad = false;
+  const d = iso(new Date(Date.now() - 4 * 36e5)), p = at0(d); p.setDate(p.getDate() - 6); const V = { seen: 1, tests: [] }; let bad = false; if (!VIEW) $('#who').textContent = 'Getting the saved hours';
   for (const f of new Set([monthOf(iso(p)), monthOf(d)])) try { const g = await pull(f); for (const k in g.data ? g.data.days : {}) { V['day:' + k] = g.data.days[k]; V.last = Math.max(V.last || 0, g.data.days[k].at || 0); if (!V.first || k < V.first) V.first = k; } } catch (e) { bad = true; }
   try { const g = await pull('tests.json'); if (g.data) V.tests = g.data.list; } catch (e) { bad = true; }
   if (bad && VIEW) return; VIEW = V; seen = 1; tests = V.tests; S = V['day:' + d] ? clone(V['day:' + d]) : newDay(d); draw(); if (bad) toast('GitHub did not answer. It tries again in 5 minutes.');
