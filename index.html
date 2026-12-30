@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Study day</title>
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0c1024">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preload" href="fonts/cormorant-garamond-latin-600-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="app">
+  <div id="land">
+    <img data-l="sunrise" alt=""><img data-l="evening" alt=""><img data-l="night" alt=""><img data-l="gold" alt="">
+    <svg viewBox="0 0 1366 834" aria-hidden="true"><defs><radialGradient id="g"><stop offset="0" stop-color="#ffdf9e" stop-opacity=".85"/><stop offset=".35" stop-color="#ffbf5e" stop-opacity=".3"/><stop offset="1" stop-color="#ffbf5e" stop-opacity="0"/></radialGradient></defs>
+      <circle id="glow" cx="922" cy="150" r="170" fill="url(#g)"/>
+      <path id="road" d="M790 768C800 735 835 712 845 680C856 645 856 603 884 577C915 549 985 535 1010 492C1030 458 1036 440 1038 408C1041 374 1085 365 1105 330C1118 300 1104 258 1080 238C1062 224 1044 238 1022 228C995 212 970 165 922 149"/>
+      <path id="lit"/><g id="lamps"></g></svg></div>
+  <div id="shade"></div>
+  <main id="col">
+    <header><p id="who"></p><p id="hours"></p><p id="of"></p></header>
+    <section id="panel"></section>
+    <nav id="tabs"><button type="button" data-t="now">Now</button><button type="button" data-t="day">My day</button><button type="button" data-t="week">Week and tests</button></nav>
+  </main>
+  <div id="toast" role="status" hidden></div>
+</div>
+<script src="engine.js"></script><script src="words.js"></script><script src="app.js"></script>
+</body></html>
