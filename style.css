@@ -108,6 +108,8 @@ form.test input[type=date]{flex:0 1 190px}
   #hours{font-size:clamp(58px,15cqw,130px)}
   #clock{font-size:clamp(64px,17cqw,136px)}
 }
+/* Netlify puts a badge in the bottom corner. While it is there, his buttons stand above it */
+@container (max-aspect-ratio:1/1){body:has(#nl-badge-frame) #col{padding-bottom:max(70px,env(safe-area-inset-bottom))}}
 @container (max-width:560px){
   #land{left:calc((100cqw - var(--w))*.68)}
   form.test input[type=text]{flex:1 1 100%}form.test input[type=date]{flex:1}
