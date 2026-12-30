@@ -18,7 +18,8 @@ button{border:0;background:none;cursor:pointer;touch-action:manipulation}
 #land img.on{opacity:1}
 #shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--scr),.5),rgba(var(--scr),.12) 52cqw,transparent 62cqw)}
 #road{fill:none;stroke:rgba(255,255,255,.5);stroke-width:1.6;stroke-dasharray:1 7;stroke-linecap:round}
-#lit{fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(255,190,90,.95));transition:stroke-dashoffset 1.1s ease-out}
+#lit{fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(255,190,90,.95))}
+.ready #lit{transition:stroke-dashoffset 1.1s ease-out}
 .lamp{fill:rgba(12,14,34,.85);stroke:rgba(255,255,255,.8);stroke-width:1.5;transition:fill .6s,stroke .6s}
 .lamp.on{fill:#ffe2a6;stroke:var(--gold);filter:drop-shadow(0 0 7px rgba(255,190,90,1))}
 #glow{opacity:0;transition:opacity 1.4s}

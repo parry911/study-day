@@ -116,5 +116,5 @@ function tick() {
 const busyTyping = () => { const a = document.activeElement; return a && a.tagName === 'INPUT' || [...document.querySelectorAll('form input')].some(i => i.value); };
 $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.t; open = null; draw(); $('#panel').scrollTop = 0; } });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { tick(); awake(); } });
-boot(); setInterval(tick, 500); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
+boot(); setTimeout(() => document.documentElement.classList.add('ready'), 300); setInterval(tick, 500); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
